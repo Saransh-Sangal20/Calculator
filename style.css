@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+.digit {
+  font-family: 'Share Tech Mono', monospace;
+}
+
+
+.digit {
+  font-family: 'Orbitron', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #A8D795;
+}
+.navbar {
+    text-align: center;
+    font-size: 50px;
+    color: #1D3557;
+    margin-top: 15px;
+}
+.captions {
+    font-size: 20px;
+}
+button {
+    width: 75px;
+    height: 60px;
+    border-radius: 10px;
+    font-size: larger;
+    transition: transform 0.1s ease-in;
+}
+.button-big-box {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.box1, .box2, .box3, .box4, .box5 {
+    display: flex;
+    gap: 15px;
+}
+.zero {
+    width: 165px;
+}
+.input-box {
+    width: 345px;
+    height: 90px;
+    text-align: right;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 35px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    margin-top: -15px;
+}
+.all-box {
+    height: 525px;
+    width: 400px;
+    background-color: white;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px 5px rgba(0,0,0,0.6);
+
+}
+footer {
+    font-size: large;
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+button:active {
+    transform: scale(0.9);
+}
+.container {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-top: 22px;
+}
